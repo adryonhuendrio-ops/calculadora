@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>minha calculadora</title>
+</head>
+<body>
+<div class="calculadora"> 
+<input type="text" id="tela" placeholder="0" class="tela">
+
+<div class="botoes">
+<button onclick="adicionarnumero('7') ">7</button>
+<button onclick="adicionarnumero('8')">8</button>
+<button onclick="adicionarnumero('9')">9</button>
+<button onclick="operacao('+')" class="operacao">+</button>
+
+<button onclick="adicionarnumero('4')">4</button>
+<button onclick="adicionarnumero('5')">5</button>
+<button onclick="adicionarnumero('6')">6</button>
+<button onclick="operacao('*')" class="operacao">*</button>
+
+<button onclick="adicionarnumero('1')">1</button>
+<button onclick="adicionarnumero('2')">2</button>
+<button onclick="adicionarnumero('3')">3</button>
+<button onclick="operacao('-')" class="operacao">-</button>
+
+<button onclick="adicionarnumero('0')" class="zero">0</button>
+            <button onclick="adicionarnumero('.')">.</button>
+            <button onclick="calcular()" class="igual">=</button>
+            <button onclick="limpar()" class="operacao">C</button>
+
+ </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
